@@ -64,6 +64,6 @@ Expected values were independently cross-checked for the sample dataset using a 
 
 ## Project video
 
-Video demonstration: [add your accessible video URL after recording]
+Video demonstration: [https://youtu.be/K_8wZaLjvnA]
 
-GitHub repository: [add your repository URL after upload]
+GitHub repository: [https://github.com/steves1200/harbor-stay-hotel-reservation-]
